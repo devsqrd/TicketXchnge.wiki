@@ -1,9 +1,8 @@
-# Default API POST/GET pages for constructed models
+## GET /api/v1/users 
 
-## User List Create page: 
-
+### Resource
 ```
-localhost:8000/api/v1/users
+GET /api/v1/users
 ```
 
 | Field | Type | Description |
@@ -14,10 +13,12 @@ localhost:8000/api/v1/users
 | l_name    | charField  | users' last name |
 | password  | charField  | user created password |
 
-## Ticket List Create page: 
 
+## GET /api/v1/tickets 
+
+### Resource
 ```
-localhost:8000/api/v1/tickets
+GET /api/v1/tickets
 ```
 
 | Field | Type | Description |
@@ -26,10 +27,12 @@ localhost:8000/api/v1/tickets
 | ticket_price | floatField | the price set by the seller for the ticket |
 | ticket_type  | charField (GA, VIP, AS) | type of the ticket; general admission, vip, or assigned seating |
 
-## Event List Create page: 
 
+## GET /api/v1/events
+
+### Resource
 ```
-localhost:8000/api/v1/events
+GET /api/v1/events
 ```
 
 | Field | Type | Description |
