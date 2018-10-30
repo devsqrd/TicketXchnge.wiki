@@ -47,15 +47,41 @@ GET /api/v1/events
 
 ## User
 ```
-"<user_name> - <f_name> <l_name>"
+{
+    "uid": 1,
+    "last_login": null,
+    "is_superuser": false,
+    "email": "test@example.com",
+    "user_name": "test_user",
+    "f_name": "",
+    "l_name": "",
+    "is_active": true,
+    "created_at": "2018-10-30T00:02:01.929241Z",
+    "groups": [],
+    "user_permissions": []
+}
 ```
 
 ## Ticket
 ```
-"<ticket_event> (<ticket_type>) - $<ticket_price>"
+{
+    "tid": 1,
+    "ticket_event": "Slander",
+    "ticket_price": 57.5,
+    "created_at": "2018-10-30T00:11:48.332613Z",
+    "ticket_type": "GA"
+}
 ```
 
 ## Event
 ```
-"<event_name> @ <event_venue> in <event_city> on <event_date>"
+{
+    "eid": 1,
+    "event_name": "Slander",
+    "event_venue": "City National Civic",
+    "event_city": "San Jose",
+    "event_date": "2018-11-10T19:00:00Z",
+    "tickets_avail": 64,
+    "created_at": "2018-10-30T00:19:19.549683Z"
+}
 ```
