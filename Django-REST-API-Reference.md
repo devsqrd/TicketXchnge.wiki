@@ -8,10 +8,11 @@ GET /api/v1/users
 | Field | Type | Description |
 | :-------- | :--------: | --------------- |
 | user_name | charField  | user identifier |
-| email     | emailField | user email associated to account |
+| email     | emailField | user email associated to account. used for login |
 | f_name    | charField  | user's first name |
 | l_name    | charField  | users' last name |
 | password  | charField  | user created password |
+| Is active | boolField  | True when user is currently logged in |
 
 
 ## GET /api/v1/tickets 
@@ -41,22 +42,22 @@ GET /api/v1/events
 | event_venue   | charField | name of event venue |
 | event_city    | charField | city event takes place |
 | event_date    | DateTimeField | date of event |
-| tickets_avail | PositiveSmallIntegerField | number of posted tickets left |
 
 # Response
 
 ## User
 ```
-{
+ {
     "uid": 1,
     "last_login": null,
     "is_superuser": false,
-    "email": "test@example.com",
-    "user_name": "test_user",
+    "email": "admin@example.com",
+    "user_name": "admin",
     "f_name": "",
     "l_name": "",
     "is_active": true,
-    "created_at": "2018-10-30T00:02:01.929241Z",
+    "password": "password",
+    "created_at": "2018-10-30T23:53:24.025332Z",
     "groups": [],
     "user_permissions": []
 }
@@ -66,9 +67,9 @@ GET /api/v1/events
 ```
 {
     "tid": 1,
-    "ticket_event": "Slander",
-    "ticket_price": 57.5,
-    "created_at": "2018-10-30T00:11:48.332613Z",
+    "ticket_event": "slander",
+    "ticket_price": 45.54,
+    "created_at": "2018-11-04T03:56:59.274072Z",
     "ticket_type": "GA"
 }
 ```
